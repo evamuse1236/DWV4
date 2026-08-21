@@ -12,6 +12,12 @@ export const WHATS_NEW: WhatsNewEntry[] = [
   {
     date: "Jul 3",
     sortDate: "2026-07-03",
+    title: "Replace LLM assistants with Hades-style character dialogue buddies",
+    description: "Retire the Groq/OpenRouter-backed planner assistant (TheMuse/Captain) and",
+  },
+  {
+    date: "Jul 3",
+    sortDate: "2026-07-03",
     title: "Regenerate What's New feed with pivot release entry",
     description: "Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>",
   },
@@ -182,12 +188,6 @@ export const WHATS_NEW: WhatsNewEntry[] = [
     sortDate: "2026-02-14",
     title: "Add admin sprint student goal insights dashboard",
     description: "Code updates shipped in commit 1b927a2.",
-  },
-  {
-    date: "Feb 13",
-    sortDate: "2026-02-13",
-    title: "Refine Viva Queue empty states for clearer layout",
-    description: "Code updates shipped in commit 497414a.",
   },
 ];
 
